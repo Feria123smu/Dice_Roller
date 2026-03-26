@@ -28,6 +28,7 @@ class MainActivity : ComponentActivity() {
                 else -> R.drawable.dice_6
             }
 
+
             diceImage.setImageResource(imageResource)
 
 
